@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Theme Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Theme Toggle -->
+        <div class="theme-toggle">
+            <button id="theme-switch" class="theme-btn">🌙 Dark Mode</button>
+        </div>
+
+        <!-- Header -->
+        <header class="header">
+            <h1>QuizMaster Pro</h1>
+            <p>Test your knowledge with our interactive quiz</p>
+        </header>
+
+        <!-- Quiz Selection Screen -->
+        <div id="quiz-selection" class="screen active">
+            <h2>Select Your Quiz</h2>
+            <div class="quiz-cards">
+                <div class="quiz-card" data-quiz="general">
+                    <h3>General Knowledge</h3>
+                    <p>10 questions on various topics</p>
+                    <button class="select-btn">Select Quiz</button>
+                </div>
+                <div class="quiz-card" data-quiz="science">
+                    <h3>Science & Technology</h3>
+                    <p>8 questions on science topics</p>
+                    <button class="select-btn">Select Quiz</button>
+                </div>
+                <div class="quiz-card" data-quiz="history">
+                    <h3>World History</h3>
+                    <p>7 questions on historical events</p>
+                    <button class="select-btn">Select Quiz</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="quiz-info">
+                    <span id="quiz-title">General Knowledge Quiz</span>
+                    <span id="question-counter">Question 1 of 10</span>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div id="progress" class="progress"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text">What is the capital of France?</h2>
+                <div id="options-container" class="options">
+                    <!-- Options will be dynamically added -->
+                </div>
+            </div>
+
+            <div class="navigation">
+                <button id="prev-btn" class="nav-btn">Previous</button>
+                <button id="next-btn" class="nav-btn">Next</button>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-container">
+                <h2>Quiz Completed!</h2>
+                <div class="score-card">
+                    <div class="score-circle">
+                        <span id="score-percentage">80%</span>
+                    </div>
+                    <p>You scored <span id="correct-answers">8</span> out of <span id="total-questions">10</span></p>
+                </div>
+                <div class="performance-feedback">
+                    <h3 id="performance-text">Great Job!</h3>
+                    <p id="performance-desc">You have good general knowledge!</p>
+                </div>
+                <div class="results-actions">
+                    <button id="restart-btn" class="action-btn">Take Another Quiz</button>
+                    <button id="review-btn" class="action-btn secondary">Review Answers</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
